@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi Portfolio | MERN Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Khushi<span class="dot">.</span></a>
+      <nav class="nav" id="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I’m Khushi</h1>
+          <p>Full-stack MERN engineer building scalable apps with clean UX, performance optimization, and delightful animations.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-card glass">
+          <h3>Featured Stats</h3>
+          <ul>
+            <li><strong>3+</strong> production apps</li>
+            <li><strong>5+</strong> REST APIs</li>
+            <li><strong>95+</strong> audit score</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container" data-reveal>
+        <h2>About Me</h2>
+        <p>With a passion for crafting clean frontend experiences and robust backend architecture, I design modern web apps using MongoDB, Express.js, React, and Node.js. I care about maintainable code, performance, accessibility, and polished UI interactions.</p>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2>Core MERN Skills</h2>
+        <div class="skill-grid" data-reveal>
+          <article class="skill-card">
+            <h3>MongoDB</h3>
+            <p>Data modeling, Aggregation, Transactions, Atlas setup.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Express.js</h3>
+            <p>API design, middleware, auth, validations, error handling.</p>
+          </article>
+          <article class="skill-card">
+            <h3>React</h3>
+            <p>Components, Hooks, state, context, performance tuning.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Node.js</h3>
+            <p>Server architecture, microservices, WebSocket, CLI automation.</p>
+          </article>
+          <article class="skill-card">
+            <h3>UI/UX</h3>
+            <p>Figma to code, responsive layouts, accessibility, animation.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Deployment</h3>
+            <p>Docker, CI/CD, Heroku, Vercel, AWS, GitHub Actions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+            <h3>1. TaskFlow Pro</h3>
+            <p>Full-featured productivity app. React + Redux for UI, Express + MongoDB backend, real-time updates via Socket.IO, JWT auth, dark mode.</p>
+            <ul>
+              <li>Time tracking and analytics</li>
+              <li>Collaborative boards with drag/drop</li>
+              <li>Unit + integration tests with Jest</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <h3>2. eCommerce Store</h3>
+            <p>Scalable shopping platform with product catalog, cart, checkout, payment flow (Stripe integration), admin dashboard and role-based access.</p>
+            <ul>
+              <li>Express REST API with validation and caching</li>
+              <li>React + React Router frontend</li>
+              <li>MongoDB hosted on Atlas</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <h3>3. LearnConnect</h3>
+            <p>Social learning community for courses and mentors. Includes content upload, messaging, review system, and progress tracking.</p>
+            <ul>
+              <li>JWT auth + refresh tokens</li>
+              <li>Frontend animations with Framer Motion</li>
+              <li>Deployed with Docker on AWS ECS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container" data-reveal>
+        <h2>Contact</h2>
+        <p>Let’s build something impactful together. I’m open to freelancing and full-time roles.</p>
+        <div class="contacts">
+          <div><strong>Email</strong><br /><a href="mailto:khushi.dev@example.com">khushi.dev@example.com</a></div>
+          <div><strong>LinkedIn</strong><br /><a href="https://www.linkedin.com/in/khushi-dev" target="_blank">linkedin.com/in/khushi-dev</a></div>
+          <div><strong>GitHub</strong><br /><a href="https://github.com/khushi-dev" target="_blank">github.com/khushi-dev</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Khushi | Built with MERN, CSS Animations & JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
